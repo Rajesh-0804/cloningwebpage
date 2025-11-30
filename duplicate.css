@@ -1,0 +1,46 @@
+/* Make section full screen */
+.section1 {
+  width: 100%;
+  height: 100vh;
+  background: url("images/coffeehouse.jpg") center/cover no-repeat;
+  position: relative; /* important for absolute children */
+}
+
+/* NAVBAR */
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 20px;
+}
+
+nav ul li {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* BIG TEXT */
+.section1 .text1 {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 70px;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* SMALL TEXT (bottom-left) */
+.section1 .text2 {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  background-color: black;
+  color: white;
+  padding: 8px 15px;
+  font-size: 18px;
+  border-radius: 5px;
+}
